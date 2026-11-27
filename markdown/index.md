@@ -17,7 +17,6 @@ This documentation describes the architecture and design reference of the [Makar
 ## Contacts
 For any question, please contact:
 
-- **Amanda Emerson**: [amanda.emerson@amd.com](mailto:amanda.emerson@amd.com) 
 - **Gordon Lau**: [gordon.lau@amd.com](mailto:gordon.lau@amd.com)
 - **Robert Green**: [robert.green@amd.com](mailto:robert.green@amd.com)
 - **Matteo Castagnaro**: [matteo.castagnaro@makarenalabs.com](mailto:matteo.castagnaro@makarenalabs.com)
